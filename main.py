@@ -8,6 +8,8 @@ Python 3, standard library only, no network.
 import os
 import sys
 
+# The entry is validated as-is: no trimming or rewriting, so what is
+# written to /output/entry.txt is exactly the line quoted in the README.
 ENTRY = "You press every button like it's a piano. Congratulations \u2014 you've just composed the world's slowest song."
 MAX_CHARS = 120
 OUTPUT_PATH = "/output/entry.txt"

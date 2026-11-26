@@ -19,6 +19,8 @@ every floor button as if the panel were an instrument. The joke lands in two
 beats — the piano comparison, then the payoff that the "song" is the slowest
 ride of your life. It only works from an elevator's point of view, it needs
 no setup, and it is fresh: no ding, no "going up", no weight-limit gag.
+The piano image also fits the setting — a row of buttons really does look
+like keys to someone standing in front of the panel all day.
 
 ## How it works
 
